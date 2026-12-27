@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Library Management System</h1>
+        <p>Welcome to Our Digital Library</p>
+    </header>
+
+    <div class="login-container">
+
+        <h2>User Login</h2>
+
+        <form id="loginForm">
+
+            <label>Username</label>
+            <input type="text" id="username"
+            placeholder="Enter username" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+            placeholder="Enter password" required>
+
+            <label>Select Role</label>
+
+            <select id="role" required>
+                <option value="">Choose your role</option>
+                <option value="admin">Admin</option>
+                <option value="librarian">Librarian</option>
+                <option value="student">Student</option>
+                <option value="faculty">Faculty</option>
+                <option value="assistant">Library Assistant</option>
+            </select>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

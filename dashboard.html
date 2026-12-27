@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <h1>Library Management System</h1>
+        <h2 id="welcome"></h2>
+        <p id="roleInfo"></p>
+
+        <div id="dashboardContent"></div>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script>
+        let username = sessionStorage.getItem("loggedInUser");
+        let role = sessionStorage.getItem("userRole");
+
+        if (!username || !role) {
+            window.location.href = "login.html";
+        }
+
+        document.getElementById("welcome").textContent =
+            "Welcome, " + username + "!";
+
+        document.getElementById("roleInfo").textContent =
+            "Your Role: " + role.toUpperCase();
+
+        let content = "";
+
+        if (role === "admin") {
+            content = "<h3>Admin Dashboard</h3><p>Manage users, books and library activities.</p>";
+        } else if (role === "librarian") {
+            content = "<h3>Librarian Dashboard</h3><p>Manage books, issue books and returns.</p>";
+        } else if (role === "student") {
+            content = "<h3>Student Dashboard</h3><p>View available books and issued books.</p>";
+        } else if (role === "faculty") {
+            content = "<h3>Faculty Dashboard</h3><p>View and borrow library books.</p>";
+        } else if (role === "assistant") {
+            content = "<h3>Assistant Dashboard</h3><p>Assist with book records and library activities.</p>";
+        }
+
+        document.getElementById("dashboardContent").innerHTML = content;
+
+        function logout() {
+            sessionStorage.clear();
+            window.location.href = "login.html";
+        }
+    </script>
+
+</body>
+</html>

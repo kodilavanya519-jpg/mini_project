@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Library Management System</h1>
+        <p>Manage Your Library Easily</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#books">Books</a>
+        <a href="#issue">Issue Books</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Our Library</h2>
+        <p>Discover, Read and Explore Knowledge</p>
+        <button onclick="showMessage()">Explore Library</button>
+    </section>
+
+    <section id="dashboard" class="dashboard">
+        <h2>Library Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Books</h3>
+                <p id="totalBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Issued Books</h3>
+                <p id="issuedBooks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Books</h3>
+                <p id="availableBooks">0</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="books" class="books">
+        <h2>Available Books</h2>
+        <div id="bookList"></div>
+    </section>
+
+    <section id="issue" class="issue">
+        <h2>Issue a Book</h2>
+        <p>Book issuing facility will be available here.</p>
+    </section>
+
+    <footer id="contact">
+        <p>Library Management System | Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
